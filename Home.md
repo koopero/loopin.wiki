@@ -1,1 +1,13 @@
-Welcome to the loopin wiki!
+# Loopin Elements 
+- [[Show]] **/show/** - Which buffer to show on screen.
+- [[Render]] **/render/:buffer_id/** - Render [[Layers|Layer]] to buffers.
+- [[Buffer]] **/buffer/:buffer_id/** - Control of buffer parameters such as resolution and format.
+- [[Mesh]] **/mesh/:mesh_id/** - Lists of vertices and indices, which may be 3D models. 
+- [[Shader]] **/shader/:shader_id/** - GLSL shaders.
+- [[Clock]] **/clock/** - Control of time and frame parameters.
+- [[Input]] **/input/** - Mouse, keyboard and touch inputs.
+- [[Text]] **/text/:buffer_id/** - Render text to buffers.
+- [[Window]] **/window/** - Window parameters such as window size, title and fullscreen.
+- [[Image]] **/image/:buffer_id/** - Load images from disk to buffers. 
+- [[Save]] **/save/:buffer_id/** - Save buffers as still images to disk.
+- [[OSD]] **/osd/** - On-screen display.
